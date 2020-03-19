@@ -5,9 +5,9 @@ This is a repository of the covid-19 response site of Tokyo Metropolitan Governm
 # Japanese
 
 * [行動規範](Principle)
-* [貢献の仕方](How-to-contribute)
+* [貢献の仕方](https://github.com/tokyo-metropolitan-gov/covid19/blob/development/CONTRIBUTING.md)
 
 # English
 
 * [Principle](Principle[English])
-* [How to Contribute](How-to-contribute[English])
+* [How to Contribute](https://github.com/tokyo-metropolitan-gov/covid19/blob/development/docs/en/CONTRIBUTING.md)
